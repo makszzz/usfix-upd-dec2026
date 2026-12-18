@@ -1,0 +1,50 @@
+# USFix Appliance Repair
+
+> Appliance repair in Vancouver, WA and Clark County. Call +13608360409; 5500 NE Fourth Plain Blvd #43, Vancouver WA 98661. Standard diagnostic fee: $99 USD; high-end appliances: $120 USD, applied toward approved repairs.
+
+## Company and appointments
+
+- [APPLIANCE REPAIR IN VANCOUVER, WA](https://usfixservices.com/)
+- [ABOUT USFIX APPLIANCE REPAIR](https://usfixservices.com/about-us)
+- [Contact USFix Appliance Repair](https://usfixservices.com/contact)
+- [Terms & Conditions](https://usfixservices.com/terms)
+- [Privacy Policy](https://usfixservices.com/privacy)
+- [GET AN APPLIANCE REPAIR QUOTE](https://usfixservices.com/get-a-quote)
+
+## Pricing and decision tools
+
+- [Appliance Repair Pricing in Vancouver, WA](https://usfixservices.com/pricing)
+- [APPLIANCE REPAIR COST IN VANCOUVER, WA](https://usfixservices.com/appliance-repair-cost-vancouver-wa)
+- [APPLIANCE REPAIR COST ESTIMATOR](https://usfixservices.com/appliance-repair-cost-estimator)
+- [REPAIR OR REPLACE? APPLIANCE DECISION TOOL](https://usfixservices.com/repair-or-replace-appliance)
+
+## Repair services
+
+- [FAST OVEN REPAIR IN VANCOUVER, WA](https://usfixservices.com/oven-repair-vancouver-wa)
+- [FAST STOVE & RANGE REPAIR IN VANCOUVER, WA](https://usfixservices.com/stove-range-repair-vancouver-wa)
+- [SUB-ZERO REFRIGERATOR REPAIR IN VANCOUVER, WA](https://usfixservices.com/sub-zero-refrigerator-repair-vancouver-wa)
+- [FAST DISHWASHER REPAIR IN VANCOUVER, WA](https://usfixservices.com/dishwasher-repair-vancouver-wa)
+- [FAST DRYER REPAIR IN VANCOUVER, WA](https://usfixservices.com/dryer-repair-vancouver-wa)
+- [WASHER REPAIR IN VANCOUVER, WA](https://usfixservices.com/washer-repair-vancouver-wa)
+- [FAST REFRIGERATOR REPAIR IN VANCOUVER, WA](https://usfixservices.com/refrigerator-repair-vancouver-wa)
+
+## Service areas
+
+- [APPLIANCE REPAIR IN ORCHARDS, WA](https://usfixservices.com/appliance-repair-orchards-wa)
+- [APPLIANCE REPAIR IN HAZEL DELL, WA](https://usfixservices.com/appliance-repair-hazel-dell-wa)
+- [APPLIANCE REPAIR IN BATTLE GROUND, WA](https://usfixservices.com/appliance-repair-battle-ground-wa)
+- [APPLIANCE REPAIR IN WASHOUGAL, WA](https://usfixservices.com/appliance-repair-washougal-wa)
+- [APPLIANCE REPAIR IN RIDGEFIELD, WA](https://usfixservices.com/appliance-repair-ridgefield-wa)
+- [APPLIANCE REPAIR IN SALMON CREEK, WA](https://usfixservices.com/appliance-repair-salmon-creek-wa)
+- [APPLIANCE REPAIR IN CAMAS, WA](https://usfixservices.com/appliance-repair-camas-wa)
+
+## Brands
+
+- [APPLIANCE BRANDS WE SERVICE](https://usfixservices.com/brands-we-service)
+
+## Agent access
+
+- [MCP Server Card](https://usfixservices.com/.well-known/mcp/server-card.json)
+- [Homepage Markdown](https://usfixservices.com/?format=markdown)
+
+All page URLs support Accept: text/markdown or ?format=markdown. The diagnostic fee tool is informational and cannot book appointments.
