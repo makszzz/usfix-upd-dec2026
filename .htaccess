@@ -1,0 +1,72 @@
+# USFix Appliance Repair — Hostinger / Apache
+# Pretty URLs, production indexing, and preview noindex.
+# Do not remove the production-host exception. It keeps usfixservices.com indexable.
+
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# Prefer the canonical host when the site is already on the production domain.
+RewriteCond %{HTTP_HOST} ^www\.usfixservices\.com$ [NC]
+RewriteRule ^ https://usfixservices.com%{REQUEST_URI} [R=301,L]
+
+# Keep source, archives, legacy snapshots, and generator files off the public site.
+RewriteRule ^(src|archive|agent-pages|content)(/|$) - [F,L]
+RewriteRule ^(AGENTS|README|PROJECT_STATUS)\.md$ - [F,L]
+
+# Generated HTML is reached through extensionless URLs. Block the raw folder.
+RewriteCond %{THE_REQUEST} \s/pages/ [NC]
+RewriteRule ^pages/ - [F,L]
+
+# Markdown and the read-only diagnostic tool go to PHP.
+RewriteCond %{QUERY_STRING} (^|&)format=markdown(&|$) [OR]
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^ agent.php [L,QSA]
+
+RewriteRule ^mcp/?$ agent.php [L]
+RewriteRule ^\.well-known/mcp/server-card\.json$ agent.php [L]
+RewriteRule ^\.well-known/usfix\.json$ agent.php [L]
+
+# Folders that exist only as generated HTML.
+RewriteRule ^([a-z0-9-]+)/$ /$1 [R=301,L]
+RewriteRule ^blog/([a-z0-9-]+)/$ /blog/$1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^blog/([a-z0-9-]+)$ pages/blog/$1.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/pages/$1.html -f
+RewriteRule ^([a-z0-9-]+)$ pages/$1.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/drafts/$1.html -f
+RewriteRule ^drafts/([a-z0-9-]+)/?$ drafts/$1.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+SetEnvIf Host "^usfixservices\.com$" usfix_prod
+SetEnvIf Host "^www\.usfixservices\.com$" usfix_prod
+Header set X-Robots-Tag "noindex, nofollow" env=!usfix_prod
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+# Content Signals: welcome search and AI answers; decline model training.
+Header set Content-Signal "search=yes, ai-input=yes, ai-train=no" env=usfix_prod
+</IfModule>
+
+# Long-lived caching for optimized images and static assets.
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 30 days"
+ExpiresByType image/png "access plus 30 days"
+ExpiresByType image/webp "access plus 30 days"
+ExpiresByType text/css "access plus 7 days"
+ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
+
+ErrorDocument 404 /404.html

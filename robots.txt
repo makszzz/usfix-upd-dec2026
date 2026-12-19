@@ -1,5 +1,72 @@
+# USFix Appliance Repair — robots.txt
+# Public pages are open to search engines and to AI search/answer crawlers.
+# AI model-training crawlers remain disallowed, matching our existing preference.
+
 User-agent: *
 Allow: /
-Content-Signal: search=yes, ai-train=no
+Disallow: /drafts/
+Disallow: /src/
+Disallow: /archive/
+Disallow: /agent-pages/
+Disallow: /content/
+Disallow: /scripts/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /drafts/
+Disallow: /src/
+Disallow: /archive/
+Disallow: /content/
+Disallow: /scripts/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /drafts/
+Disallow: /src/
+Disallow: /archive/
+Disallow: /content/
+Disallow: /scripts/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /drafts/
+Disallow: /src/
+Disallow: /archive/
+Disallow: /content/
+Disallow: /scripts/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /drafts/
+Disallow: /src/
+Disallow: /archive/
+Disallow: /content/
+Disallow: /scripts/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /drafts/
+Disallow: /src/
+Disallow: /archive/
+Disallow: /content/
+Disallow: /scripts/
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+# Content Signals: allow search and AI answers; decline model training.
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 Sitemap: https://usfixservices.com/sitemap.xml
