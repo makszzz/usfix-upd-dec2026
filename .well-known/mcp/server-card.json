@@ -1,0 +1,11 @@
+{
+  "serverInfo": {
+    "name": "USFix Appliance Repair",
+    "version": "2026-12-18"
+  },
+  "instructions": "Public diagnostic fee lookup only. The fee is a flat $99 for all supported residential appliances, including luxury brands, and is applied toward an approved repair. Contact USFix to confirm a repair quote or appointment.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://usfixservices.com/mcp"
+  }
+}
